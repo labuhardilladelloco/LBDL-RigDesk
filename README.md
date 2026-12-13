@@ -1,0 +1,53 @@
+# LBDL RigDesk
+
+Editor independiente y gratuito para gestionar, editar y escuchar presets compatibles con el **Dimehead NAM Player** y su firmware 1.2.0.
+
+## Funciones principales
+
+- Apertura y edición de respaldos NPB.
+- Importación y escucha de modelos NAM e impulsos IR.
+- Integración con el catálogo de TONE3000.
+- Edición visual de la cadena y los parámetros del preset.
+- Exportación de respaldos compatibles con el pedal.
+- Procesamiento de audio ASIO en Windows.
+
+## Descargar
+
+Los instaladores oficiales se publican en la sección **Releases** de este repositorio. Descarga siempre la versión más reciente y comprueba el SHA-256 indicado en las notas de la versión.
+
+## Requisitos
+
+- Windows de 64 bits.
+- Microsoft Edge WebView2 Runtime.
+- Para trabajar con respaldos del pedal: NAM Player con firmware compatible.
+
+Antes de importar un respaldo modificado en el dispositivo, conserva siempre una copia del respaldo original.
+
+## Créditos
+
+LBDL RigDesk ha sido concebido, desarrollado e integrado por **LaBuhardillaDelLoco**.
+
+El diseño y el flujo de trabajo de la interfaz están inspirados en la disposición física y la estética del NAM Player de Dimehead.
+
+LBDL RigDesk es un proyecto independiente y no oficial. No está afiliado, patrocinado ni respaldado por Dimehead ni por Neural Amp Modeler. Los nombres, marcas, firmware y componentes de terceros pertenecen a sus respectivos titulares.
+
+## Apoyar el proyecto
+
+Si LBDL RigDesk te resulta útil, puedes [apoyar el proyecto mediante PayPal](https://www.paypal.biz/lbdl123).
+
+## Distribución
+
+Este repositorio contiene documentación y distribuye versiones compiladas mediante GitHub Releases. No contiene el código fuente del programa.
+
+---
+
+## English
+
+LBDL RigDesk is a free, independent editor for managing, editing and auditioning presets compatible with the **Dimehead NAM Player** running firmware 1.2.0.
+
+Official installers are published in this repository's **Releases** section. Always download the latest version and verify the SHA-256 shown in its release notes.
+
+The interface design and workflow are inspired by the physical layout and aesthetics of the Dimehead NAM Player. LBDL RigDesk is an independent, unofficial project and is not affiliated with, sponsored by or endorsed by Dimehead or Neural Amp Modeler.
+
+This repository contains documentation and distributes compiled releases. It does not contain the application's source code.
+
