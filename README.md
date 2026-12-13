@@ -2,6 +2,12 @@
 
 Editor independiente y gratuito para gestionar, editar y escuchar presets compatibles con el **Dimehead NAM Player** y su firmware 1.2.0.
 
+## Historia del proyecto
+
+Soy usuario de la pedalera NAM Player de Dimehead desde hace aproximadamente tres años y siempre me ha parecido un producto fantástico. Sin embargo, echaba de menos un editor que me permitiera configurar y organizar mi pedalera de una forma más cómoda desde el ordenador.
+
+De esa necesidad nació LBDL RigDesk. Desde que lo utilizo, he vuelto a disfrutar y a usar mi NAM Player con más ganas. Este proyecto nace del aprecio por la pedalera y del deseo de facilitar su uso a otros miembros de la comunidad.
+
 ## Funciones principales
 
 - Apertura y edición de respaldos NPB.
@@ -44,6 +50,8 @@ Este repositorio contiene documentación y distribuye versiones compiladas media
 ## English
 
 LBDL RigDesk is a free, independent editor for managing, editing and auditioning presets compatible with the **Dimehead NAM Player** running firmware 1.2.0.
+
+I have used the Dimehead NAM Player for approximately three years and have always considered it a fantastic product. I did, however, miss having a desktop editor that made configuring and organising the pedal easier. That need led to LBDL RigDesk. Since using it, I have enjoyed and used my NAM Player more than ever. This project comes from an appreciation of the pedal and a desire to make it more convenient for other members of the community.
 
 Official installers are published in this repository's **Releases** section. Always download the latest version and verify the SHA-256 shown in its release notes.
 
