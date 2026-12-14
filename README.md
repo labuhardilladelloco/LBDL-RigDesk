@@ -19,7 +19,22 @@ De esa necesidad nació LBDL RigDesk. Desde que lo utilizo, he vuelto a disfruta
 
 ## Descargar
 
-Los instaladores oficiales se publican en la sección **Releases** de este repositorio. Descarga siempre la versión más reciente y comprueba el SHA-256 indicado en las notas de la versión.
+> **Versión beta 0.16.2.** Descarga el instalador desde [Releases](../../releases/latest) (`LBDL-RigDesk-0.16.2-Setup.exe`, Windows x64, unos 215 MB).
+
+El instalador aún no está firmado, así que Windows SmartScreen puede mostrar "editor desconocido". Pulsa **Más información → Ejecutar de todos modos**. Para comprobar que el archivo es el original, ejecuta en PowerShell:
+
+```powershell
+Get-FileHash .\LBDL-RigDesk-0.16.2-Setup.exe
+```
+
+El resultado debe coincidir con el SHA-256 de las [notas de la versión](RELEASE-NOTES-0.16.2.md).
+
+## Primeros pasos
+
+1. Instala LBDL RigDesk y ábrelo.
+2. Descarga el firmware 1.2.0 desde Dimehead y selecciónalo en la app (solo la primera vez, para ver los presets de fábrica).
+3. Abre un respaldo NPB de tu pedal, edita y exporta.
+4. Carga el respaldo en el pedal. **Guarda antes una copia del original.**
 
 ## Requisitos
 
@@ -64,4 +79,3 @@ The NAM Player firmware is not distributed with LBDL RigDesk. To use the factory
 The interface design and workflow are inspired by the physical layout and aesthetics of the Dimehead NAM Player. LBDL RigDesk is an independent, unofficial project and is not affiliated with, sponsored by or endorsed by Dimehead or Neural Amp Modeler.
 
 This repository contains documentation and distributes compiled releases. It does not contain the application's source code.
-

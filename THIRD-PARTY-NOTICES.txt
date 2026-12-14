@@ -1,4 +1,4 @@
-LBDL RigDesk 0.16.1 includes or interoperates with third-party components.
+LBDL RigDesk 0.16.2 includes or interoperates with third-party components.
 The complete licence texts distributed with the application are stored in app/licenses.
 
 Microsoft .NET Runtime 10
@@ -23,4 +23,3 @@ Neural Amp Modeler names and technology remain the property of their respective 
 Dimehead and NAM Player names, firmware and hardware remain the property of their respective owners.
 
 The Dimehead NAM Player firmware is not distributed with LBDL RigDesk.
-

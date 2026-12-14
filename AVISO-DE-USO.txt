@@ -1,4 +1,4 @@
-AVISO DE USO — LBDL RIGDESK 0.16.1
+AVISO DE USO — LBDL RIGDESK 0.16.2
 
 LBDL RigDesk es una aplicación gratuita creada por LaBuhardillaDelLoco para la comunidad.
 
@@ -14,7 +14,7 @@ Al instalar o utilizar LBDL RigDesk, el usuario declara haber leído y aceptado 
 
 ---
 
-USE NOTICE — LBDL RIGDESK 0.16.1
+USE NOTICE — LBDL RIGDESK 0.16.2
 
 LBDL RigDesk is a free application created by LaBuhardillaDelLoco for the community.
 
@@ -27,4 +27,3 @@ Third-party names, trademarks, firmware and components belong to their respectiv
 The software is provided “as is”, without express or implied warranties, to the maximum extent permitted by law. Installation and use are at the user's own responsibility.
 
 By installing or using LBDL RigDesk, the user confirms that they have read and accepted this notice.
-
