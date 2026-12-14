@@ -1,17 +1,26 @@
-LBDL RigDesk includes or interoperates with third-party components.
+LBDL RigDesk 0.16.1 includes or interoperates with third-party components.
+The complete licence texts distributed with the application are stored in app/licenses.
 
-Microsoft WebView2 Runtime
-Copyright Microsoft Corporation. Distributed and licensed separately by Microsoft.
+Microsoft .NET Runtime 10
+Copyright Microsoft Corporation and contributors.
 
-Node.js
-Copyright Node.js contributors. Licensed under its respective terms.
+Microsoft WebView2 SDK 1.0.4370.26
+Copyright Microsoft Corporation.
 
-neural-amp-modeler-wasm
+Node.js 24.14.0
+Copyright Node.js contributors.
+
+neural-amp-modeler-wasm 4.1.0
 Licensed under its respective upstream terms.
 
-NAudio.Asio and NAudio.Nam
-Licensed under the terms supplied by their respective publishers.
+NAudio.Asio, NAudio.Core and NAudio.Nam 3.4.0-preview.2
+Copyright © 2026 Mark Heath and contributors. MIT License.
+
+System.Numerics.Tensors 9.0.0
+Copyright .NET Foundation and contributors. MIT License.
 
 Neural Amp Modeler names and technology remain the property of their respective owners.
 Dimehead and NAM Player names, firmware and hardware remain the property of their respective owners.
+
+The Dimehead NAM Player firmware is not distributed with LBDL RigDesk.
 
