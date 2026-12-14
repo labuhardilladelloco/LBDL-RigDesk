@@ -1,9 +1,0 @@
-# Este repositorio publica documentación y versiones compiladas mediante GitHub Releases.
-# No añadir código fuente, firmware ni binarios al historial Git.
-*
-!.gitignore
-!README.md
-!AVISO-DE-USO.txt
-!THIRD-PARTY-NOTICES.txt
-!apoyar-rigdesk.svg
-!support-rigdesk.svg
