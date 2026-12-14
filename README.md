@@ -1,47 +1,38 @@
 # LBDL RigDesk
 
-**Prepara el directo en el PC y llévate el trabajo hecho al pedal.**
+**Edita, escucha y organiza tus presets del NAM Player desde el PC.**
 
-RigDesk es un **editor de presets y simulador gratuito para Windows**. Organiza los sonidos de tu repertorio, ajústalos mientras tocas y llévalos al **Dimehead NAM Player** con los nombres, colores y pulsadores ya asignados. Compatible con el firmware **1.2.0**.
+RigDesk es un **editor de presets y simulador gratuito para Windows** compatible con el **Dimehead NAM Player**. Abre un respaldo de tu pedalera, enchufa la guitarra al PC y escucha cada cambio mientras tocas. Cuando el preset esté a tu gusto, devuélvelo al pedal con sus ajustes, nombre, color y asignación de pulsador.
 
-[Descargar para Windows](https://github.com/labuhardilladelloco/LBDL-RigDesk/releases) · [Qué puedes hacer](#qué-puedes-hacer) · [English](#english)
+[Descargar para Windows](https://github.com/labuhardilladelloco/LBDL-RigDesk/releases) · [Qué puedes hacer](#qué-puedes-hacer) · [Cómo funciona](#cómo-funciona) · [English](#english)
 
 ## Qué puedes hacer
 
-### 🎛️ Organiza tus presets para el directo
+- **🎛️ Editar y organizar tus presets.** Ajusta la cadena de señal, cambia nombres y colores, y decide qué sonido va en cada posición de memoria y pulsador. Puedes retocar un solo preset o preparar todo un repertorio.
+- **🎸 Escuchar los cambios mientras tocas.** Conecta la guitarra a tu interfaz de audio y usa la pedalera virtual para probar modelos NAM, respuestas a impulsos (IR) y ajustes de la cadena en tiempo real mediante ASIO.
+- **🔎 Probar sonidos de TONE3000 en tu propia cadena.** Explora [TONE3000](https://www.tone3000.com/) desde RigDesk. Prueba capturas NAM e IR compatibles con tu guitarra y tus ajustes antes de decidir cuáles incorporar al preset.
 
-Abre un respaldo `.npb` de tu NAM Player y prepara el repertorio desde el ordenador. Cambia nombres y colores, coloca cada preset en su posición de memoria, asigna los pulsadores y ajusta la cadena de señal. Cuando lo tengas, exporta un respaldo compatible para importarlo en el pedal.
+## Cómo funciona
 
-### 🎸 Ajusta el sonido mientras tocas
+1. **Importa** en RigDesk el respaldo `.npb` que exportaste desde tu NAM Player.
+2. **Edita y escucha** los presets en el PC. Déjalos en las posiciones de memoria y pulsadores que quieras usar.
+3. **Exporta un nuevo `.npb`** e impórtalo en el pedal. Conserva el respaldo original para poder volver atrás.
 
-Enchufa la guitarra a tu interfaz y escucha el preset en la pedalera virtual mientras cambias sus parámetros. Combina modelos **NAM** con respuestas a impulsos (**IR**) y prueba el sonido en tiempo real con **ASIO** en Windows antes de llevarlo a la pedalera.
+## Descarga y requisitos
 
-### 🔎 Descubre sonidos en TONE3000
+El instalador está en [GitHub Releases](https://github.com/labuhardilladelloco/LBDL-RigDesk/releases). Puedes verificarlo con el SHA-256 de las notas de la versión.
 
-Explora el catálogo de [TONE3000](https://www.tone3000.com/) desde RigDesk y prueba capturas NAM e IR compatibles en tu propia cadena. Así puedes decidir si una captura te convence con tu guitarra y tus ajustes. Si te encaja, úsala en el preset que estés preparando para el NAM Player.
-
-## Del PC al pedal en cuatro pasos
-
-1. **Abre** una copia del respaldo `.npb` de tu NAM Player.
-2. **Organiza** el repertorio: posiciones de memoria, colores y pulsadores.
-3. **Toca y ajusta** los sonidos con la guitarra conectada al PC.
-4. **Exporta** el respaldo modificado e impórtalo en el pedal. Conserva el original para poder volver atrás.
-
-## Descargar y empezar
-
-Los instaladores de LBDL RigDesk se distribuyen en [GitHub Releases](https://github.com/labuhardilladelloco/LBDL-RigDesk/releases). Comprueba el SHA-256 indicado en las notas de la versión.
-
-- **PC:** Windows de 64 bits y Microsoft Edge WebView2 Runtime.
-- **Para tocar en tiempo real:** interfaz de audio con controlador ASIO.
-- **Para importar y exportar respaldos:** Dimehead NAM Player con firmware compatible (1.2.0).
+- **Para usar RigDesk:** Windows de 64 bits y Microsoft Edge WebView2 Runtime.
+- **Para tocar y escuchar en tiempo real:** interfaz de audio con controlador ASIO.
+- **Para intercambiar respaldos `.npb`:** Dimehead NAM Player con firmware **1.2.0**.
 
 ## Por qué hice RigDesk
 
-Llevo unos tres años usando el NAM Player. Me encanta la pedalera, pero echaba de menos poder sentarme con la guitarra y el ordenador, comparar sonidos y dejar el repertorio listo antes del ensayo. RigDesk nació para eso. Desde que lo uso, he vuelto a disfrutar más de mi NAM Player, y quería compartirlo con otros guitarristas que echasen en falta lo mismo.
+Después de unos tres años con el NAM Player, seguía echando de menos algo muy concreto: sentarme con la guitarra y el ordenador, comparar capturas con mis propios ajustes y pasar al pedal la configuración que acababa de probar. Hice RigDesk para poder hacer todo eso en el mismo sitio y compartirlo con quienes también lo echaban en falta.
 
 ## Apoyar el proyecto
 
-Si RigDesk te ahorra tiempo preparando el directo, puedes ayudarme a seguir mejorándolo.
+Si RigDesk te ayuda a encontrar tus sonidos o te ahorra tiempo organizándolos, tu apoyo me ayuda a seguir desarrollándolo.
 
 [![Apoyar el proyecto](./apoyar-rigdesk.svg)](https://www.paypal.biz/lbdl123)
 
@@ -57,22 +48,46 @@ Este repositorio contiene la documentación y distribuye versiones compiladas. N
 
 ## English
 
-**Build your live rig on your PC, then take it to the pedal.**
+**Edit, audition and organise your NAM Player presets on your PC.**
 
-RigDesk is a **free, independent Windows preset editor and simulator**. Organise the sounds for your set, dial them in while you play, and take them to your **Dimehead NAM Player** with names, colours and footswitches already assigned. Compatible with firmware **1.2.0**.
+RigDesk is a **free Windows preset editor and simulator** for the **Dimehead NAM Player**. Open a backup from your pedal, plug your guitar into your PC and hear each change as you play. Once the preset sounds right, transfer it back to the pedal with its settings, name, colour and footswitch assignment.
 
-- **Organise your live presets.** Open a `.npb` backup, move presets into the right memory slots, set names, colours and footswitch assignments, and edit the signal chain.
-- **Dial in sounds while you play.** Plug into an audio interface, combine NAM models and impulse responses (IRs), and audition the preset in real time using ASIO on Windows.
-- **Explore [TONE3000](https://www.tone3000.com/).** Try compatible captures and IRs in your own signal chain and use the ones you like in presets you prepare for the NAM Player.
+[Download for Windows](https://github.com/labuhardilladelloco/LBDL-RigDesk/releases) · [Features](#features) · [How it works](#how-it-works) · [Español](#lbdl-rigdesk)
 
-**The workflow:** open a backup → organise and audition your presets → export → import into the NAM Player. Keep a copy of the original backup so you can go back.
+### Features
 
-I built RigDesk after using the NAM Player for about three years. I loved the pedal, but wanted to sit down with my guitar and PC, compare sounds and get my set ready before rehearsal.
+- **🎛️ Edit and organise presets.** Adjust the signal chain, change names and colours, and choose what goes in each memory slot and on each footswitch. Tweak one preset or organise an entire set.
+- **🎸 Hear your changes as you play.** Plug into your audio interface and use the virtual pedal to try NAM models, impulse responses (IRs) and signal-chain settings in real time via ASIO.
+- **🔎 Try TONE3000 sounds in your own signal chain.** Browse [TONE3000](https://www.tone3000.com/) from RigDesk and try compatible NAM captures and IRs with your guitar and settings before adding them to a preset.
 
-**Download:** Get the installer from [GitHub Releases](https://github.com/labuhardilladelloco/LBDL-RigDesk/releases) and verify the SHA-256 in the release notes. Requires 64-bit Windows and Microsoft Edge WebView2 Runtime. For live monitoring, use an audio interface with an ASIO driver.
+### How it works
 
-If RigDesk saves you time getting ready for a gig, you can help me keep improving it.
+1. **Import** the `.npb` backup you exported from your NAM Player.
+2. **Edit and audition** presets on your PC. Set the memory slots and footswitches you want to use.
+3. **Export a new `.npb`** and import it into the pedal. Keep the original backup so you can restore it.
+
+### Download and requirements
+
+Get the installer from [GitHub Releases](https://github.com/labuhardilladelloco/LBDL-RigDesk/releases). You can verify it against the SHA-256 in the release notes.
+
+- **To run RigDesk:** 64-bit Windows and Microsoft Edge WebView2 Runtime.
+- **To play and listen in real time:** an audio interface with an ASIO driver.
+- **To transfer `.npb` backups:** Dimehead NAM Player running firmware **1.2.0**.
+
+### Why I built RigDesk
+
+After about three years with the NAM Player, I still wanted a way to sit down with my guitar and PC, compare captures using my own settings, and take the setup I'd just auditioned back to the pedal. I built RigDesk to do all of that in one place and share it with anyone who wanted the same thing.
+
+### Support the project
+
+If RigDesk helps you find the sounds you want or saves you time organising them, your support helps me keep developing it.
 
 [![Support the project](./support-rigdesk.svg)](https://www.paypal.biz/lbdl123)
 
-RigDesk was created by **LaBuhardillaDelLoco**. Its interface is inspired by the [Dimehead NAM Player](https://www.dimehead.de/product/nam-player/). [Neural Amp Modeler (NAM)](https://www.neuralampmodeler.com/) is an open-source project created by [Steven Atkinson](https://github.com/sdatkinson). RigDesk is an independent, unofficial project. It is not affiliated with, sponsored by or endorsed by Dimehead or Neural Amp Modeler. This repository distributes compiled releases and documentation, not the application's source code.
+### Credits and distribution
+
+Created by **LaBuhardillaDelLoco**. The interface is inspired by the controls and design of the [Dimehead NAM Player](https://www.dimehead.de/product/nam-player/). [Neural Amp Modeler (NAM)](https://www.neuralampmodeler.com/) is an open-source project created by [Steven Atkinson](https://github.com/sdatkinson).
+
+RigDesk is an independent, unofficial project. It is not affiliated with, sponsored by or endorsed by Dimehead or Neural Amp Modeler. Third-party names, trademarks, firmware and components belong to their respective owners.
+
+This repository contains documentation and compiled releases, not the application's source code.
