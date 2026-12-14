@@ -18,7 +18,7 @@ Enchufa la guitarra a tu interfaz y escucha el preset en la pedalera virtual mie
 
 ### 🔎 Descubre sonidos en TONE3000
 
-Explora el catálogo desde RigDesk y prueba capturas NAM e IR compatibles en tu propia cadena. Así puedes decidir si una captura te convence con tu guitarra y tus ajustes. Si te encaja, úsala en el preset que estés preparando para el NAM Player.
+Explora el catálogo de [TONE3000](https://www.tone3000.com/) desde RigDesk y prueba capturas NAM e IR compatibles en tu propia cadena. Así puedes decidir si una captura te convence con tu guitarra y tus ajustes. Si te encaja, úsala en el preset que estés preparando para el NAM Player.
 
 ## Del PC al pedal en cuatro pasos
 
@@ -63,7 +63,7 @@ RigDesk is a **free, independent Windows preset editor and simulator**. Organise
 
 - **Organise your live presets.** Open a `.npb` backup, move presets into the right memory slots, set names, colours and footswitch assignments, and edit the signal chain.
 - **Dial in sounds while you play.** Plug into an audio interface, combine NAM models and impulse responses (IRs), and audition the preset in real time using ASIO on Windows.
-- **Explore TONE3000.** Try compatible captures and IRs in your own signal chain and use the ones you like in presets you prepare for the NAM Player.
+- **Explore [TONE3000](https://www.tone3000.com/).** Try compatible captures and IRs in your own signal chain and use the ones you like in presets you prepare for the NAM Player.
 
 **The workflow:** open a backup → organise and audition your presets → export → import into the NAM Player. Keep a copy of the original backup so you can go back.
 
