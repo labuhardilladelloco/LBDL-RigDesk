@@ -41,7 +41,7 @@ Llevo unos tres años usando el NAM Player. Me encanta la pedalera, pero echaba 
 
 ## Apoyar el proyecto
 
-Si RigDesk te resulta útil, compártelo con otro guitarrista que use un NAM Player. También ayuda mucho probarlo con tu equipo y contar qué funciona bien y qué se puede mejorar.
+[Apoyar el proyecto](https://www.paypal.biz/lbdl123)
 
 ## Créditos y distribución
 
@@ -69,6 +69,6 @@ I built RigDesk after using the NAM Player for about three years. I loved the pe
 
 **Download:** Get the installer from [GitHub Releases](https://github.com/labuhardilladelloco/LBDL-RigDesk/releases) and verify the SHA-256 in the release notes. Requires 64-bit Windows and Microsoft Edge WebView2 Runtime. For live monitoring, use an audio interface with an ASIO driver.
 
-**Support the project:** Share RigDesk with another NAM Player user or try it with your own setup and tell us what works and what could be better.
+[Support the project](https://www.paypal.biz/lbdl123)
 
 RigDesk was created by **LaBuhardillaDelLoco** and is an independent, unofficial project. It is not affiliated with, sponsored by or endorsed by Dimehead or Neural Amp Modeler. This repository distributes compiled releases and documentation, not the application's source code.
