@@ -47,7 +47,7 @@ Si RigDesk te ahorra tiempo preparando el directo, puedes ayudarme a seguir mejo
 
 ## Créditos y distribución
 
-Creado por **LaBuhardillaDelLoco**. La interfaz está inspirada en los controles y la estética del NAM Player de Dimehead.
+Creado por **LaBuhardillaDelLoco**. La interfaz está inspirada en los controles y la estética del [NAM Player de Dimehead](https://www.dimehead.de/product/nam-player/). [Neural Amp Modeler (NAM)](https://www.neuralampmodeler.com/) es un proyecto de código abierto creado por [Steven Atkinson](https://github.com/sdatkinson).
 
 RigDesk es un proyecto independiente y no oficial. No está afiliado, patrocinado ni respaldado por Dimehead ni por Neural Amp Modeler. Los nombres, marcas, firmware y componentes de terceros pertenecen a sus respectivos titulares.
 
@@ -75,4 +75,4 @@ If RigDesk saves you time getting ready for a gig, you can help me keep improvin
 
 [![Support the project](https://img.shields.io/badge/Support%20the%20project-B63E1C?style=for-the-badge)](https://www.paypal.biz/lbdl123)
 
-RigDesk was created by **LaBuhardillaDelLoco** and is an independent, unofficial project. It is not affiliated with, sponsored by or endorsed by Dimehead or Neural Amp Modeler. This repository distributes compiled releases and documentation, not the application's source code.
+RigDesk was created by **LaBuhardillaDelLoco**. Its interface is inspired by the [Dimehead NAM Player](https://www.dimehead.de/product/nam-player/). [Neural Amp Modeler (NAM)](https://www.neuralampmodeler.com/) is an open-source project created by [Steven Atkinson](https://github.com/sdatkinson). RigDesk is an independent, unofficial project. It is not affiliated with, sponsored by or endorsed by Dimehead or Neural Amp Modeler. This repository distributes compiled releases and documentation, not the application's source code.
