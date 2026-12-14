@@ -2,9 +2,7 @@
 
 **Prepara el directo en el PC y llévate el trabajo hecho al pedal.**
 
-Un limpio para la intro, un sonido con pegada para el estribillo y un solo que salga al pisar el pulsador correcto. Con **RigDesk** puedes organizar esos sonidos, ajustarlos tocando la guitarra y llevar el repertorio preparado a tu **Dimehead NAM Player**.
-
-RigDesk es un **editor de presets y simulador gratuito para Windows**, compatible con el NAM Player con firmware **1.2.0**.
+RigDesk es un **editor de presets y simulador gratuito para Windows**. Organiza los sonidos de tu repertorio, ajústalos mientras tocas y llévalos al **Dimehead NAM Player** con los nombres, colores y pulsadores ya asignados. Compatible con el firmware **1.2.0**.
 
 [Descargar para Windows](https://github.com/labuhardilladelloco/LBDL-RigDesk/releases) · [Qué puedes hacer](#qué-puedes-hacer) · [English](#english)
 
@@ -59,7 +57,7 @@ Este repositorio contiene la documentación y distribuye versiones compiladas. N
 
 **Build your live rig on your PC, then take it to the pedal.**
 
-A clean tone for the intro, a heavier sound for the chorus and a lead preset under the right footswitch. **RigDesk** is a free, independent Windows preset editor and simulator for the **Dimehead NAM Player** running firmware **1.2.0**.
+RigDesk is a **free, independent Windows preset editor and simulator**. Organise the sounds for your set, dial them in while you play, and take them to your **Dimehead NAM Player** with names, colours and footswitches already assigned. Compatible with firmware **1.2.0**.
 
 - **Organise your live presets.** Open a `.npb` backup, move presets into the right memory slots, set names, colours and footswitch assignments, and edit the signal chain.
 - **Dial in sounds while you play.** Plug into an audio interface, combine NAM models and impulse responses (IRs), and audition the preset in real time using ASIO on Windows.
