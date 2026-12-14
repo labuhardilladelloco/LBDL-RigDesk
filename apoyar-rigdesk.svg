@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="211" height="48" viewBox="0 0 211 48" role="img" aria-label="Apoyar el proyecto">
+  <title>Apoyar el proyecto</title>
+  <rect x="1" y="1" width="209" height="46" rx="12" fill="#17181D" stroke="#FF7949" stroke-width="1.5"/>
+  <rect x="9" y="9" width="30" height="30" rx="8" fill="#FF7949"/>
+  <path d="M24 30.5 17.9 24.7c-4-3.8 1.4-9.2 5.2-5.3l.9.9.9-.9c3.8-3.9 9.2 1.5 5.2 5.3z" fill="#17181D"/>
+  <text x="49" y="24.5" dominant-baseline="central" fill="#F5F1E9" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-weight="650" font-size="15">Apoyar el proyecto</text>
+  <path d="M185 24h9m-4-4 4 4-4 4" fill="none" stroke="#FF9B78" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
