@@ -8,3 +8,6 @@
 !apoyar-rigdesk.svg
 !support-rigdesk.svg
 !RELEASE-NOTES-*.md
+!docs/
+!docs/screenshots/
+!docs/screenshots/*.png

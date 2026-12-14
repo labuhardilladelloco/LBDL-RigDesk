@@ -8,14 +8,23 @@ Soy usuario de la pedalera NAM Player de Dimehead desde hace aproximadamente tre
 
 De esa necesidad nació LBDL RigDesk. Desde que lo utilizo, he vuelto a disfrutar y a usar mi NAM Player con más ganas. Este proyecto nace del aprecio por la pedalera y del deseo de facilitar su uso a otros miembros de la comunidad.
 
+![Vista general de LBDL RigDesk](docs/screenshots/overview.png)
+
 ## Funciones principales
 
 - Apertura y edición de respaldos NPB.
-- Importación y escucha de modelos NAM e impulsos IR.
+- Importación y escucha de modelos NAM e impulsos IR, con búsqueda rápida de archivos.
+
+![Selección de captura NAM con búsqueda](docs/screenshots/nam-boost-search.png)
+
+![Bloque IR con filtros pasa-altos y pasa-bajos](docs/screenshots/ir.png)
+
 - Integración con el catálogo de TONE3000.
 - Edición visual de la cadena y los parámetros del preset.
 - Exportación de respaldos compatibles con el pedal.
 - Procesamiento de audio ASIO en Windows.
+
+![Escucha con ASIO](docs/screenshots/listen-asio.png)
 
 ## Descargar
 
