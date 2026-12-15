@@ -20,23 +20,26 @@ De esa necesidad nació LBDL RigDesk. Desde que lo utilizo, he vuelto a disfruta
 ![Bloque IR con filtros pasa-altos y pasa-bajos](docs/screenshots/ir.png)
 
 - Integración con el catálogo de TONE3000.
+- Ayuda integrada para crear y reconocer la clave pública de TONE3000.
 - Edición visual de la cadena y los parámetros del preset.
+- Historial de deshacer y rehacer, indicador de cambios y restauración segura.
 - Exportación de respaldos compatibles con el pedal.
+- Recuperación versionada de la sesión e informe antes de exportar.
 - Procesamiento de audio ASIO en Windows.
 
 ![Escucha con ASIO](docs/screenshots/listen-asio.png)
 
 ## Descargar
 
-> **Versión beta 0.16.2.** Descarga el instalador desde [Releases](../../releases/latest) (`LBDL-RigDesk-0.16.2-Setup.exe`, Windows x64, unos 215 MB).
+> **Versión beta 0.17.1.** [Descargar LBDL RigDesk 0.17.1](../../releases/tag/v0.17.1) (`LBDL-RigDesk-0.17.1-Setup.exe`, Windows x64, unos 215 MB).
 
 El instalador aún no está firmado, así que Windows SmartScreen puede mostrar "editor desconocido". Pulsa **Más información → Ejecutar de todos modos**. Para comprobar que el archivo es el original, ejecuta en PowerShell:
 
 ```powershell
-Get-FileHash .\LBDL-RigDesk-0.16.2-Setup.exe
+Get-FileHash .\LBDL-RigDesk-0.17.1-Setup.exe
 ```
 
-El resultado debe coincidir con el SHA-256 de las [notas de la versión](RELEASE-NOTES-0.16.2.md).
+El resultado debe ser `94D2E4E26B06B04BCC7A92307239AA3A279D251F0A8B287C423F83C8F8E17D39`, el mismo SHA-256 que figura en las [notas de la versión](RELEASE-NOTES-0.17.1.md).
 
 ## Primeros pasos
 
